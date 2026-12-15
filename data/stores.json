@@ -1,0 +1,492 @@
+[
+  {
+    "id": "store-1",
+    "name": "Mercado Laureta",
+    "type": "Mercado",
+    "work": true,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-2",
+    "name": "Oficina do Bairro",
+    "type": "Oficina",
+    "work": false,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-3",
+    "name": "Lanchonete Raio",
+    "type": "Lanchonete",
+    "work": true,
+    "drink": true,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-4",
+    "name": "Farmácia Vida",
+    "type": "Farmácia",
+    "work": false,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-5",
+    "name": "Loja de Peças",
+    "type": "Loja",
+    "work": false,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-6",
+    "name": "Padaria Pão Quente",
+    "type": "Padaria",
+    "work": true,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-7",
+    "name": "Posto Grau",
+    "type": "Posto",
+    "work": true,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-8",
+    "name": "Eletrônicos Plus",
+    "type": "Loja",
+    "work": false,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-9",
+    "name": "Supermercado Grande",
+    "type": "Mercado",
+    "work": true,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-10",
+    "name": "Garagem 24h",
+    "type": "Loja",
+    "work": false,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-11",
+    "name": "Açaí da Praça",
+    "type": "Açaí",
+    "work": false,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-12",
+    "name": "Loja de Roupas",
+    "type": "Loja",
+    "work": false,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-13",
+    "name": "Bicicletaria Mesa",
+    "type": "Loja",
+    "work": false,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-14",
+    "name": "Mini Mercado Emas",
+    "type": "Mercado",
+    "work": true,
+    "drink": false,
+    "specialty": false,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-15",
+    "name": "Distribuidora Bebidas Samambaia",
+    "type": "Distribuidora",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-16",
+    "name": "Pastelaria do Parque",
+    "type": "Pastelaria",
+    "work": true,
+    "drink": false,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-17",
+    "name": "Jantinha da Quadra",
+    "type": "Jantinha",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-18",
+    "name": "Adega Sol Nascente",
+    "type": "Adega",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-19",
+    "name": "Distribuidora de Bebidas Sol",
+    "type": "Distribuidora",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-20",
+    "name": "Lanchonete de Salgados",
+    "type": "Lanchonete",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-21",
+    "name": "Jantinha da Noite",
+    "type": "Jantinha",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-22",
+    "name": "Pastelaria Central",
+    "type": "Pastelaria",
+    "work": true,
+    "drink": false,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-23",
+    "name": "Lanchonete de Salgados Ceilândia",
+    "type": "Lanchonete",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-24",
+    "name": "Adega Ceilândia",
+    "type": "Adega",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-25",
+    "name": "Jantinha do Feirante",
+    "type": "Jantinha",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-26",
+    "name": "Jantinha do Lago",
+    "type": "Jantinha",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-27",
+    "name": "Restaurante Caseiro Paranoá",
+    "type": "Restaurante",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-28",
+    "name": "Distribuidora Paranoá",
+    "type": "Distribuidora",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-29",
+    "name": "Pastelaria do Lago",
+    "type": "Pastelaria",
+    "work": true,
+    "drink": false,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-30",
+    "name": "Distribuidora Expansão",
+    "type": "Distribuidora",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-31",
+    "name": "Pastelaria da Obra",
+    "type": "Pastelaria",
+    "work": true,
+    "drink": false,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-32",
+    "name": "Jantinha do Trabalhador",
+    "type": "Jantinha",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-33",
+    "name": "Lanchonete de Salgados Obra",
+    "type": "Lanchonete",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-34",
+    "name": "Jantinha da Praça Leste",
+    "type": "Jantinha",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-35",
+    "name": "Pastelaria Gama",
+    "type": "Pastelaria",
+    "work": true,
+    "drink": false,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-36",
+    "name": "Adega Leste",
+    "type": "Adega",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-37",
+    "name": "Distribuidora Gama Leste",
+    "type": "Distribuidora",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-38",
+    "name": "Jantinha Oeste",
+    "type": "Jantinha",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-39",
+    "name": "Distribuidora de Bebidas Oeste",
+    "type": "Distribuidora",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-40",
+    "name": "Lanchonete de Salgados Oeste",
+    "type": "Lanchonete",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-41",
+    "name": "Pastelaria da Feira",
+    "type": "Pastelaria",
+    "work": true,
+    "drink": false,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-42",
+    "name": "Pastelaria das Emas",
+    "type": "Pastelaria",
+    "work": true,
+    "drink": false,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-43",
+    "name": "Adega Recanto",
+    "type": "Adega",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-44",
+    "name": "Distribuidora das Emas",
+    "type": "Distribuidora",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-45",
+    "name": "Cantina do Congresso",
+    "type": "Cantina",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-46",
+    "name": "Distribuidora Nacional",
+    "type": "Distribuidora",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-47",
+    "name": "Jantinha dos Servidores",
+    "type": "Jantinha",
+    "work": true,
+    "drink": true,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-48",
+    "name": "Pastelaria da Esplanada",
+    "type": "Pastelaria",
+    "work": true,
+    "drink": false,
+    "specialty": true,
+    "color": "#455a64",
+    "accent": "#ffd54f"
+  },
+  {
+    "id": "store-9df7sz",
+    "name": "ADEGA",
+    "type": "bebidas",
+    "color": "#88a80b",
+    "accent": "#00e02d",
+    "work": true,
+    "drink": true,
+    "specialty": true
+  }
+]

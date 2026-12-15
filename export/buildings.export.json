@@ -1,0 +1,54 @@
+[
+  {
+    "id": "bld-1",
+    "name": "Prédio Centro",
+    "type": "building",
+    "x": 40,
+    "z": -30,
+    "w": 18,
+    "d": 14,
+    "h": 22,
+    "color": "#607d8b",
+    "roofColor": "#455a64",
+    "wantedLevel": 0
+  },
+  {
+    "id": "bld-2",
+    "name": "Torre Alta",
+    "type": "tower",
+    "x": -60,
+    "z": 40,
+    "w": 14,
+    "d": 14,
+    "h": 38,
+    "color": "#78909c",
+    "roofColor": "#546e7a",
+    "wantedLevel": 0
+  },
+  {
+    "id": "bld-3",
+    "name": "Galpão",
+    "type": "warehouse",
+    "x": 80,
+    "z": 80,
+    "w": 24,
+    "d": 18,
+    "h": 10,
+    "color": "#8d6e63",
+    "roofColor": "#5d4037",
+    "wantedLevel": 0
+  },
+  {
+    "id": "bld-4",
+    "name": "Base da Polícia",
+    "type": "police",
+    "x": -100,
+    "z": -100,
+    "w": 20,
+    "d": 16,
+    "h": 12,
+    "color": "#1a237e",
+    "roofColor": "#0d1642",
+    "wantedLevel": 2
+  }
+]

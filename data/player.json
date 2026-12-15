@@ -1,0 +1,19 @@
+{
+  "name": "Piloto Laureta",
+  "skin": "#c6804e",
+  "shirt": "#a20606",
+  "pants": "#0058e6",
+  "shoe": "#4eaa3c",
+  "helmet": "#e66565",
+  "hair": "#000000",
+  "glove": "#d6d7d6",
+  "visor": "#222222",
+  "passenger": {
+    "name": "Garupa",
+    "skin": "#f0b58e",
+    "dress": "#e91e63",
+    "hair": "#3e2723",
+    "shoe": "#212121"
+  },
+  "notes": "Cores do personagem usadas no editor. Exporte para aplicar no código do player."
+}

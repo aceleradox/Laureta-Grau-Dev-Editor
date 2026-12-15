@@ -1,0 +1,27 @@
+/* Animações HUD - Laureta Grau */
+@keyframes hudPulse {
+  0%, 100% { transform: scale(1); filter: brightness(1); }
+  50% { transform: scale(1.03); filter: brightness(1.25); }
+}
+
+@keyframes wantedBlink {
+  0%, 100% { opacity: 1; text-shadow: 0 0 4px rgba(255,82,82,.4); }
+  50% { opacity: 0.6; text-shadow: 0 0 12px rgba(255,82,82,.9); }
+}
+
+@keyframes captureDanger {
+  0%, 100% { box-shadow: inset 0 0 0 rgba(255,0,0,0); }
+  50% { box-shadow: inset 0 0 40px rgba(255,0,0,.25); }
+}
+
+@keyframes barGlow {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.35); }
+}
+
+.hud-bar-fill.escape { animation: barGlow 1.2s infinite; }
+.hud-bar-fill.prox { animation: barGlow 0.8s infinite; }
+.hud-bar-fill.capture { animation: barGlow 0.5s infinite; }
+#wanted.flash { animation: wantedBlink .6s infinite; }
+#game-over:not(.hidden) .game-over-panel { animation: hudPulse 1.2s ease-in-out 1; }
+body.capture-danger { animation: captureDanger .8s infinite; }
