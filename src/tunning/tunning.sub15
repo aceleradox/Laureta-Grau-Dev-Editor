@@ -1,0 +1,5 @@
+[sub15]
+name=tunning
+type=system
+files=tunning.js,tunning.css,../pecas/pecas.js
+desc=Sistema de tuning de motos com peças

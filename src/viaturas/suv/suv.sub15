@@ -1,0 +1,5 @@
+[sub15]
+name=suv
+type=viatura
+model=SUV Tático
+files=suv.js,suv-side.svg,suv-top.svg,suv-icon.svg

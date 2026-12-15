@@ -1,0 +1,5 @@
+[sub15]
+name=interceptor
+type=viatura
+model=Interceptor
+files=interceptor.js,interceptor-side.svg,interceptor-top.svg,interceptor-icon.svg

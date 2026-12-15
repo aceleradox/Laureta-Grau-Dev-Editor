@@ -1,0 +1,5 @@
+[sub15]
+name=helicoptero
+type=viatura
+model=Interceptor Pesado
+files=helicoptero.js,helicoptero-side.svg,helicoptero-top.svg,helicoptero-icon.svg

@@ -1,0 +1,7 @@
+{
+  "type": "police",
+  "count": 12,
+  "maxSpeedKmh": 155,
+  "color": "#111111",
+  "lightbar": ["#ff0000", "#0066ff"]
+}

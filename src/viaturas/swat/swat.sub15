@@ -1,0 +1,5 @@
+[sub15]
+name=swat
+type=viatura
+model=SWAT Van
+files=swat.js,swat-side.svg,swat-top.svg,swat-icon.svg

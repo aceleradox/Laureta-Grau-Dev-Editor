@@ -1,0 +1,5 @@
+[sub15]
+name=federal
+type=viatura
+model=Federal
+files=federal.js,federal-side.svg,federal-top.svg,federal-icon.svg

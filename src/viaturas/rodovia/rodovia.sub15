@@ -1,0 +1,5 @@
+[sub15]
+name=rodovia
+type=viatura
+model=Rodovia
+files=rodovia.js,rodovia-side.svg,rodovia-top.svg,rodovia-icon.svg

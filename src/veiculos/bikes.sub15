@@ -1,0 +1,11 @@
+{
+  "bikes": [
+    { "id": "start150", "name": "Start 150", "unlocked": true, "maxSpeed": 95, "accel": 22, "brake": 28, "turn": 2.2, "color": "#d32f2f" },
+    { "id": "fan160",   "name": "Fan 160",   "unlocked": true, "maxSpeed": 105, "accel": 24, "brake": 30, "turn": 2.1, "color": "#1976d2" },
+    { "id": "titan160", "name": "Titan 160", "unlocked": true, "maxSpeed": 115, "accel": 26, "brake": 32, "turn": 2.0, "color": "#388e3c" },
+    { "id": "xre190",   "name": "XRE 190",   "unlocked": false, "maxSpeed": 125, "accel": 28, "brake": 33, "turn": 1.95, "color": "#f57c00" },
+    { "id": "cb300",    "name": "CB 300",    "unlocked": false, "maxSpeed": 140, "accel": 32, "brake": 35, "turn": 1.85, "color": "#7b1fa2" },
+    { "id": "hornet",   "name": "Hornet",    "unlocked": false, "maxSpeed": 160, "accel": 36, "brake": 38, "turn": 1.75, "color": "#fbc02d" },
+    { "id": "s1000",    "name": "S1000 RR",  "unlocked": false, "maxSpeed": 190, "accel": 44, "brake": 42, "turn": 1.6,  "color": "#eceff1" }
+  ]
+}

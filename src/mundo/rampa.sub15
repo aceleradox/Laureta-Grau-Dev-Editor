@@ -1,0 +1,7 @@
+{
+  "id": "rampa",
+  "type": "ramp",
+  "material": "concreto",
+  "climbable": true,
+  "rooftopAccess": true
+}

@@ -1,0 +1,5 @@
+[sub15]
+name=hyper
+type=viatura
+model=Hyper Pursuit
+files=hyper.js,hyper-side.svg,hyper-top.svg,hyper-icon.svg

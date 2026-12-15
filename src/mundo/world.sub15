@@ -1,0 +1,9 @@
+{
+  "tile": 20,
+  "grid": 24,
+  "roadEvery": 4,
+  "buildingChance": 0.55,
+  "rampChance": 0.08,
+  "treeChance": 0.35,
+  "speedCameraLimit": 90
+}

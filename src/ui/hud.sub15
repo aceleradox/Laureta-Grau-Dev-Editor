@@ -1,0 +1,5 @@
+{
+  "id": "hud",
+  "elements": ["speed", "bike", "wanted", "radar", "minimap", "help"],
+  "style": "src/css/hud.css"
+}

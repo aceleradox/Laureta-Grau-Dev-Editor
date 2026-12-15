@@ -1,0 +1,5 @@
+[sub15]
+name=patrulha
+type=viatura
+model=Patrulha
+files=patrulha.js,patrulha-side.svg,patrulha-top.svg,patrulha-icon.svg

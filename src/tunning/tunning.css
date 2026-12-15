@@ -1,0 +1,10 @@
+.tuning-panel{background:rgba(0,0,0,.72);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:12px;color:#fff;font-family:Arial,sans-serif;max-width:520px}
+.tuning-title{font-size:20px;font-weight:700;margin-bottom:8px}
+.tuning-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tuning-piece{display:flex;gap:8px;align-items:center;background:rgba(255,255,255,.06);padding:8px;border-radius:8px}
+.tuning-piece img{width:40px;height:40px;background:#111;border-radius:6px}
+.tuning-piece .name{font-weight:700;font-size:13px}
+.tuning-piece .desc{font-size:11px;opacity:.8}
+.tuning-piece button{margin-left:auto;background:#ffb300;border:none;color:#111;font-weight:700;padding:6px 8px;border-radius:6px;cursor:pointer}
+.tuning-piece button:disabled{opacity:.5;cursor:default}
+.tuning-piece.installed{outline:1px solid #4caf50}

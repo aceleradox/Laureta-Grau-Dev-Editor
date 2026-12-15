@@ -1,0 +1,5 @@
+[sub15]
+name=apocalipse
+type=viatura
+model=Apocalipse
+files=apocalipse.js,apocalipse-side.svg,apocalipse-top.svg,apocalipse-icon.svg

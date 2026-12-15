@@ -1,0 +1,5 @@
+[sub15]
+name=ghost
+type=viatura
+model=Ghost
+files=ghost.js,ghost-side.svg,ghost-top.svg,ghost-icon.svg

@@ -1,0 +1,5 @@
+[sub15]
+name=blindado
+type=viatura
+model=Blindado
+files=blindado.js,blindado-side.svg,blindado-top.svg,blindado-icon.svg

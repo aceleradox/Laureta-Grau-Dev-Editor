@@ -1,0 +1,8 @@
+{
+  "name": "Cidade Grau e Fuga",
+  "type": "open-world",
+  "size": 480,
+  "features": ["casas", "predios", "pistas", "vegetacao", "semaforos", "pardais", "rampas", "tetos-dirigiveis"],
+  "policeCars": 12,
+  "bikes": 7
+}

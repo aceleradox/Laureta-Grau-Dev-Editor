@@ -1,0 +1,5 @@
+[sub15]
+name=tatico
+type=viatura
+model=Tático
+files=tatico.js,tatico-side.svg,tatico-top.svg,tatico-icon.svg
