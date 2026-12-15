@@ -1,0 +1,5 @@
+[sub15]
+name=cb300
+type=moto
+model=CB 300
+files=cb300.js,cb300-side.svg,cb300-front.svg,cb300-icon.svg

@@ -1,0 +1,5 @@
+[sub15]
+name=r1
+type=moto
+model=R1
+files=r1.js,r1-side.svg,r1-front.svg,r1-icon.svg

@@ -1,0 +1,5 @@
+[sub15]
+name=titan160
+type=moto
+model=Titan 160
+files=titan160.js,titan160-side.svg,titan160-front.svg,titan160-icon.svg

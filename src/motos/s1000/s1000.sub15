@@ -1,0 +1,5 @@
+[sub15]
+name=s1000
+type=moto
+model=S1000 RR
+files=s1000.js,s1000-side.svg,s1000-front.svg,s1000-icon.svg

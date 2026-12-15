@@ -1,0 +1,5 @@
+[sub15]
+name=cbr600
+type=moto
+model=CBR 600
+files=cbr600.js,cbr600-side.svg,cbr600-front.svg,cbr600-icon.svg

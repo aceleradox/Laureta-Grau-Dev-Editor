@@ -1,0 +1,5 @@
+[sub15]
+name=start150
+type=moto
+model=Start 150
+files=start150.js,start150-side.svg,start150-front.svg,start150-icon.svg

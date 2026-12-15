@@ -1,0 +1,5 @@
+[sub15]
+name=hornet
+type=moto
+model=Hornet
+files=hornet.js,hornet-side.svg,hornet-front.svg,hornet-icon.svg

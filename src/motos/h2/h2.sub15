@@ -1,0 +1,5 @@
+[sub15]
+name=h2
+type=moto
+model=H2
+files=h2.js,h2-side.svg,h2-front.svg,h2-icon.svg

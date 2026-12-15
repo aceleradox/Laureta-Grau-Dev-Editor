@@ -1,0 +1,5 @@
+[sub15]
+name=fan160
+type=moto
+model=Fan 160
+files=fan160.js,fan160-side.svg,fan160-front.svg,fan160-icon.svg
