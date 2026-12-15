@@ -1,0 +1,8 @@
+# mesh.sub15
+type: mesh-utils
+version: 1
+owner: mesh.js
+exports:
+  - createBox
+  - createCylinder
+  - createSphere

@@ -1,0 +1,54 @@
+#cardapio-overlay {
+  position: fixed; inset: 0; z-index: 150; display: flex; align-items: center; justify-content: center;
+  background: rgba(4, 8, 12, .72); color: #fff; backdrop-filter: blur(3px);
+}
+#cardapio-overlay.hidden { display: none; }
+.cardapio-panel {
+  width: min(94vw, 680px); max-height: 88vh; overflow: auto;
+  background: linear-gradient(160deg, rgba(24, 30, 38, .98), rgba(13, 17, 22, .98));
+  border: 1px solid rgba(255, 152, 0, .55); border-radius: 16px;
+  padding: 18px 20px 16px; box-shadow: 0 22px 70px rgba(0, 0, 0, .65);
+}
+.cardapio-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.cardapio-kicker { color: #ffb74d; font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; }
+.cardapio-panel h2 { margin: 2px 0 2px; font-size: 25px; color: #ffd54f; }
+.cardapio-subtitle { color: #bbb; font-size: 13px; }
+.cardapio-close {
+  background: rgba(255, 255, 255, .08); color: #fff; border: 1px solid rgba(255, 255, 255, .2);
+  border-radius: 8px; width: 36px; height: 36px; cursor: pointer; font-size: 18px;
+}
+.cardapio-close:hover { background: rgba(255, 82, 82, .35); }
+.cardapio-status {
+  min-height: 18px; margin: 10px 0 8px; font-size: 13px; color: #b9ffdf;
+}
+.cardapio-status.erro { color: #ff8a80; }
+.cardapio-status.ok { color: #b9ffdf; }
+.cardapio-grupo { margin-top: 12px; }
+.cardapio-grupo h3 {
+  margin: 0 0 7px; color: #90a4ae; font-size: 12px; letter-spacing: 1px; text-transform: uppercase;
+  border-bottom: 1px solid rgba(255, 255, 255, .08); padding-bottom: 5px;
+}
+.cardapio-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
+.cardapio-item {
+  display: flex; align-items: center; gap: 10px; text-align: left; cursor: pointer;
+  background: rgba(255, 255, 255, .06); color: #fff; border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 10px; padding: 10px 12px; transition: border-color .12s, background .12s;
+}
+.cardapio-item:hover { border-color: #ff9800; background: rgba(255, 152, 0, .13); }
+.cardapio-icone { font-size: 23px; line-height: 1; }
+.cardapio-nome { display: flex; flex-direction: column; flex: 1; gap: 2px; }
+.cardapio-nome b { font-size: 14px; }
+.cardapio-nome small { color: #aeb8c2; font-size: 11px; }
+.cardapio-preco { color: #ffd54f; font-weight: 800; font-size: 14px; }
+.cardapio-footer {
+  display: flex; justify-content: space-between; gap: 10px; margin-top: 14px;
+  padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .08);
+  color: #aeb8c2; font-size: 12px;
+}
+.cardapio-footer b { color: #7cfc90; }
+
+@media (max-width: 520px) {
+  .cardapio-panel { padding: 14px; }
+  .cardapio-panel h2 { font-size: 21px; }
+  .cardapio-row { grid-template-columns: 1fr; }
+}

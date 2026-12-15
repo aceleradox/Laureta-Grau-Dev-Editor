@@ -1,0 +1,5 @@
+{
+  "engine": "procedural-web-audio",
+  "effects": ["engine", "siren", "radar", "crash", "unlock"],
+  "musicGenerator": "IA-daw.js"
+}

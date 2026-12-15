@@ -1,0 +1,7 @@
+{
+  "id": "lensflare",
+  "texture": "src/efeitos/lensflare.svg",
+  "enabled": true,
+  "opacity": 0.55,
+  "scale": 120
+}
