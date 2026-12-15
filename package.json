@@ -1,0 +1,19 @@
+{
+  "name": "laureta-grau-dev-editor",
+  "version": "1.1.28",
+  "private": true,
+  "description": "DEV Editor local do Laureta Grau - editar/criar/remover objetos do jogo e rodar preview.",
+  "main": "server.js",
+  "gameData": "game.sub15",
+  "scripts": {
+    "start": "node server.js",
+    "editor": "node server.js",
+    "game": "node server.js",
+    "editor:window": "powershell -ExecutionPolicy Bypass -File \"./start editor.ps1\"",
+    "game:window": "powershell -ExecutionPolicy Bypass -File \"./start game.ps1\"",
+    "bughunt": "node ia-bughunt.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-build="laureta-web">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laureta Grau</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="stylesheet" href="assets/css/hud.css">
+  <link rel="stylesheet" href="assets/css/hud@keyframe.css">
+  <link rel="stylesheet" href="assets/css/cardapio.css">
+  <style>
+    /* Blur leve de velocidade: só no canvas do jogo e só na terceira pessoa. */
+    #game-canvas { transition: filter 120ms linear; }
+    #game-canvas.gf-speed-blur { filter: blur(1px); }
+  </style>
+</head>
+<body>
+  <div id="hud">
+    <div class="hud-title">LAURETA GRAU</div>
+    <div class="hud-row"><span>Velocidade</span><b id="hud-speed">0 km/h</b></div>
+    <div class="hud-row"><span>Moto</span><b id="hud-bike">-</b></div>
+    <div class="hud-row"><span>Procurado</span><b id="hud-wanted">0 ★</b></div>
+    <div class="hud-row"><span>Bounty</span><b id="hud-bounty">0</b></div>
+    <div class="hud-row"><span>Radar</span><b id="hud-radar">OK</b></div>
+    <div class="hud-bar-wrap"><span>Fuga</span><div class="hud-bar"><div id="bar-escape" class="hud-bar-fill escape"></div></div></div>
+    <div class="hud-bar-wrap"><span>Proximidade</span><div class="hud-bar"><div id="bar-prox" class="hud-bar-fill prox"></div></div></div>
+    <div class="hud-bar-wrap" id="capture-wrap" style="display:none"><span>Captura</span><div class="hud-bar"><div id="bar-capture" class="hud-bar-fill capture"></div></div></div>
+    <div id="taser-wrap" class="hidden"><div>TASER! Clique para resistir <b id="taser-clicks">0/6</b></div><div class="hud-bar"><div id="bar-taser" class="hud-bar-fill taser"></div></div></div>
+    <div class="hud-help">WASD/Setas: mover • Shift: turbo • Espaço: derrapa/pula rampa • E: empinar • F: sair/entrar moto • G: trabalhar/assaltar/cardápio do vendedor • C/V/M: câmera • botão direito: olhar • clique no taser: resistir • 0-9: moto • R: reset • ESC/P: pausa</div>
+  </div>
+  <div id="mode-hud" class="hidden">
+    <div class="mode-title-row"><span id="mode-title">Missão</span><span class="mode-timer"><b id="mode-timer-label">Tempo</b> <b id="mode-timer">--:--</b></span></div>
+    <div id="mode-objective" class="mode-objective"></div>
+    <div id="mode-progress" class="mode-progress"></div>
+    <div class="mode-bar"><div id="mode-bar"></div></div>
+    <div id="mode-hint" class="mode-hint"></div>
+  </div>
+  <div id="minimap-wrap">
+    <canvas id="minimap" width="180" height="180"></canvas>
+    <div class="minimap-legend"><span class="dot distribuidora"></span>Distribuidora <span class="dot comida"></span>Comida/bebida <span class="dot trabalho"></span>Trabalho</div>
+  </div>
+  <div id="interact-prompt" class="hidden"></div>
+  <div id="center-msg"></div>
+
+  <div id="menu-overlay">
+    <div class="menu-panel">
+      <div class="menu-logo">LAURETA GRAU</div>
+      <div class="menu-sub">Freeroam • Fuga da Polícia</div>
+      <div id="menu-bounty-wrap" class="menu-bounty">🪙 Moedas de Fuga (Bounty): <b id="menu-bounty">0</b></div>
+      <div id="menu-garage-wrap" class="menu-bounty">🏠 Garagem: <b id="menu-garage-count">0/12</b> • Moto atual: <b id="menu-garage-bike">-</b></div>
+      <div id="menu-main" class="menu-screen">
+        <button class="menu-btn" id="btn-start">Start Game</button>
+        <button class="menu-btn" id="btn-modes">Modos de Jogo</button>
+        <button class="menu-btn" id="btn-career">Carreira • 35 Missões</button>
+        <button class="menu-btn" id="btn-bikes">Escolher Moto</button>
+        <button class="menu-btn" id="btn-city">Escolher Cidade</button>
+        <button class="menu-btn" id="btn-jobs">Empregos</button>
+        <button class="menu-btn" id="btn-options">Options</button>
+        <button class="menu-btn secondary hidden" id="btn-install-app">Instalar app</button>
+        <div class="menu-donate">solicitando, caso queira ajudar, mande um donate</div>
+      </div>
+      <div id="menu-bikes" class="menu-screen hidden">
+        <div class="menu-section-title">Escolher Moto</div>
+        <div id="bike-list" class="bike-list"></div>
+        <button class="menu-btn secondary" id="btn-bikes-back">Voltar</button>
+      </div>
+      <div id="menu-city" class="menu-screen hidden">
+        <div class="menu-section-title">Escolher Cidade</div>
+        <div id="city-list" class="bike-list"></div>
+        <button class="menu-btn secondary" id="btn-city-back">Voltar</button>
+      </div>
+      <div id="menu-jobs" class="menu-screen hidden">
+        <div class="menu-section-title">Empregos</div>
+        <div id="job-city-info" class="menu-bounty">Cidade: - • Nível 1/99</div>
+        <div id="job-list" class="bike-list"></div>
+        <div class="menu-donate">solicitando, caso queira ajudar, mande um donate</div>
+        <button class="menu-btn secondary" id="btn-jobs-back">Voltar</button>
+      </div>
+      <div id="menu-modes" class="menu-screen hidden">
+        <div class="menu-section-title">Modos de Jogo</div>
+        <div id="mode-list" class="bike-list"></div>
+        <button class="menu-btn secondary" id="btn-modes-back">Voltar</button>
+      </div>
+      <div id="menu-career" class="menu-screen hidden">
+        <div class="menu-section-title">Carreira • 35 Objetivos</div>
+        <div id="career-progress" class="menu-bounty">Progresso: 0/35</div>
+        <div id="objective-list" class="bike-list"></div>
+        <button class="menu-btn secondary" id="btn-career-reset">Zerar Carreira</button>
+        <button class="menu-btn secondary" id="btn-career-back">Voltar</button>
+      </div>
+      <div id="menu-options" class="menu-screen hidden">
+        <div class="menu-section-title">Options / Gráficos</div>
+        <label class="menu-opt"><span>Preset</span>
+          <select id="opt-quality"><option value="low">Baixa (mais FPS)</option><option value="medium" selected>Média</option><option value="high">Alta</option><option value="custom">Personalizado</option></select>
+        </label>
+        <label class="menu-opt"><span>Resolução</span>
+          <select id="opt-resolution"><option value="0.35">35%</option><option value="0.4">40%</option><option value="0.45">45%</option><option value="0.5">50%</option><option value="0.65">65%</option><option value="0.8">80%</option><option value="1">100%</option><option value="1.25">125%</option></select>
+        </label>
+        <label class="menu-opt"><span>Distância de cena</span>
+          <select id="opt-distance"><option value="60">60m</option><option value="85">85m</option><option value="120">120m</option><option value="180">180m</option><option value="260">260m</option><option value="380">380m</option><option value="500">500m</option></select>
+        </label>
+        <label class="menu-opt"><span>Início da neblina</span>
+          <select id="opt-fognear"><option value="10">10m</option><option value="20">20m</option><option value="30">30m</option><option value="50">50m</option></select>
+        </label>
+        <label class="menu-opt"><span>Tamanho da sombra</span>
+          <select id="opt-shadowmap"><option value="256">256</option><option value="512">512</option><option value="1024">1024</option><option value="2048">2048</option></select>
+        </label>
+        <label class="menu-opt"><span>Lensflare</span>
+          <select id="opt-lensflare"><option value="off" selected>Desligado</option><option value="on">Ligado</option></select>
+        </label>
+        <label class="menu-opt"><span>Neblina (fog)</span>
+          <select id="opt-fog"><option value="on" selected>Ligada</option><option value="off">Desligada</option></select>
+        </label>
+        <label class="menu-opt"><span>Pulo em rampas</span>
+          <select id="opt-rampjump"><option value="on" selected>Ligado</option><option value="off">Desligado</option></select>
+        </label>
+        <label class="menu-opt"><span>FPS máximo</span>
+          <select id="opt-maxfps"><option value="24">24 FPS</option><option value="30">30 FPS</option><option value="45">45 FPS</option><option value="60" selected>60 FPS</option><option value="120">120 FPS</option></select>
+        </label>
+        <label class="menu-opt"><span>Sombras</span>
+          <select id="opt-shadows"><option value="off" selected>Desligadas</option><option value="on">Ligadas</option></select>
+        </label>
+        <label class="menu-opt"><span>Antialias</span>
+          <select id="opt-antialias"><option value="off">Desligado</option><option value="on" selected>Ligado</option></select>
+        </label>
+        <label class="menu-opt"><span>Tráfego</span>
+          <select id="opt-traffic"><option value="0">Sem tráfego</option><option value="1">Mínimo</option><option value="2">Muito leve</option><option value="4">Leve</option><option value="8" selected>Médio</option><option value="12">Alto</option></select>
+        </label>
+        <label class="menu-opt"><span>Viaturas</span>
+          <select id="opt-police"><option value="0">Sem polícia</option><option value="2">Mínimas</option><option value="3">Poucas</option><option value="4">Algumas</option><option value="6">Médio</option><option value="9">Muitas</option><option value="12">Máximo</option></select>
+        </label>
+        <label class="menu-opt"><span>Detalhe do mundo</span>
+          <select id="opt-detail"><option value="0.15">Mínimo</option><option value="0.18">Baixo</option><option value="0.35">Baixo+</option><option value="0.7">Médio</option><option value="1">Alto</option></select>
+        </label>
+        <label class="menu-opt"><span>Pedestres</span>
+          <select id="opt-peds"><option value="0">Sem pedestres</option><option value="0.3">Poucos</option><option value="0.6">Alguns</option><option value="1" selected>Todos</option></select>
+        </label>
+        <label class="menu-opt"><span>Vegetação</span>
+          <select id="opt-veg"><option value="0.1">Mínima</option><option value="0.2">Baixa</option><option value="0.45">Média</option><option value="0.8" selected>Alta</option></select>
+        </label>
+        <label class="menu-opt"><span>Árvores</span>
+          <select id="opt-trees"><option value="0.25">Poucas</option><option value="0.5">Metade</option><option value="1" selected>Todas</option></select>
+        </label>
+        <label class="menu-opt"><span>Arbustos</span>
+          <select id="opt-bushes"><option value="0.2">Poucos</option><option value="0.4">Metade</option><option value="1" selected>Todos</option></select>
+        </label>
+        <label class="menu-opt"><span>Gramas</span>
+          <select id="opt-grass"><option value="0.2">Poucas</option><option value="0.3">Metade</option><option value="1" selected>Todas</option></select>
+        </label>
+        <label class="menu-opt"><span>Vento (atualizar a cada)</span>
+          <select id="opt-wind"><option value="1">1 frame</option><option value="2">2 frames</option><option value="4">4 frames</option><option value="6">6 frames</option><option value="8">8 frames</option></select>
+        </label>
+        <label class="menu-opt"><span>Luzes dos postes</span>
+          <select id="opt-polelights"><option value="off" selected>Sem luz real</option><option value="on">Luz real</option></select>
+        </label>
+        <label class="menu-opt"><span>Detalhe das lojas</span>
+          <select id="opt-storedetail"><option value="0.15">Mínimo</option><option value="0.25">Baixo</option><option value="0.5">Médio</option><option value="0.85">Alto</option></select>
+        </label>
+        <label class="menu-opt"><span>Lojas na cidade</span>
+          <select id="opt-stores"><option value="6">6</option><option value="8">8</option><option value="12">12</option><option value="18">18</option><option value="22">22</option></select>
+        </label>
+        <label class="menu-opt"><span>HUD (atualizar a cada)</span>
+          <select id="opt-hudevery"><option value="1">1 frame</option><option value="2">2 frames</option><option value="3">3 frames</option><option value="5">5 frames</option></select>
+        </label>
+        <label class="menu-opt"><span>Minimapa (atualizar a cada)</span>
+          <select id="opt-minimapevery"><option value="1">1 frame</option><option value="2">2 frames</option><option value="3">3 frames</option><option value="5">5 frames</option></select>
+        </label>
+        <label class="menu-opt"><span>Minimapa</span>
+          <select id="opt-minimap"><option value="off">Desligado</option><option value="on" selected>Ligado</option></select>
+        </label>
+        <label class="menu-opt"><span>Colisão suave (não cair da moto)</span>
+          <select id="opt-softcollision"><option value="off">Desligada</option><option value="on" selected>Ligada</option></select>
+        </label>
+        <label class="menu-opt"><span>Ragdoll ao descer/bater</span>
+          <select id="opt-ragdoll"><option value="off">Desligado</option><option value="on" selected>Ligado</option></select>
+        </label>
+        <label class="menu-opt" id="opt-christmas-wrap" style="display:none"><span>Modo Natalino 🎄</span>
+          <select id="opt-christmas"><option value="off">Desligado</option><option value="on">Ligado</option></select>
+        </label>
+        <label class="menu-opt"><span>Som</span>
+          <select id="opt-sound"><option value="on" selected>Ligado</option><option value="off">Desligado</option></select>
+        </label>
+        <label class="menu-opt"><span>Rádio FM (efeito, sem música)</span>
+          <select id="opt-radio"><option value="on">Ligado</option><option value="off" selected>Desligado</option></select>
+        </label>
+        <label class="menu-opt"><span>Modo câmera</span>
+          <select id="opt-camera"><option value="0">Terceira pessoa (perto)</option><option value="1">Terceira pessoa (longe)</option><option value="2">Primeira pessoa (vlog)</option></select>
+        </label>
+        <label class="menu-opt"><span>Sensibilidade câmera</span>
+          <input id="opt-sens" type="range" min="0.5" max="2" step="0.1" value="1">
+        </label>
+        <button class="menu-btn secondary" id="btn-options-back">Voltar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mission-result" class="hidden">
+    <div class="game-over-panel">
+      <h1 id="mission-result-title">MISSÃO COMPLETA</h1>
+      <p id="mission-result-text"></p>
+      <button class="menu-btn" id="btn-mission-next">Próxima Missão</button>
+      <button class="menu-btn secondary" id="btn-mission-retry">Repetir</button>
+      <button class="menu-btn secondary" id="btn-mission-menu">Menu</button>
+    </div>
+  </div>
+
+  <div id="game-over" class="hidden">
+    <div class="game-over-panel">
+      <h1>VOCÊ FOI CAPTURADO</h1>
+      <p id="game-over-reason">A polícia te pegou.</p>
+      <p id="game-over-bounty">Bounty: 0</p>
+      <button class="menu-btn" id="btn-restart">Recomeçar</button>
+      <button class="menu-btn secondary" id="btn-menu">Menu</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      let deferred = null;
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferred = e;
+        const btn = document.getElementById('btn-install-app');
+        if (btn) btn.classList.remove('hidden');
+      });
+      window.addEventListener('DOMContentLoaded', () => {
+        const btn = document.getElementById('btn-install-app');
+        if (!btn) return;
+        btn.addEventListener('click', async () => {
+          if (!deferred) return;
+          deferred.prompt();
+          await deferred.userChoice;
+          deferred = null;
+          btn.classList.add('hidden');
+        });
+      });
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        });
+      }
+    })();
+  </script>
+  <script src="adscomplement.js"></script>
+  <script type="importmap">
+    { "imports": { "three": "./assets/three.module.js" } }
+  </script>
+  <script type="module" src="gamelogic/main.js"></script>
+</body>
+</html>

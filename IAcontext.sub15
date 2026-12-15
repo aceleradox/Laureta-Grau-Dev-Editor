@@ -1,0 +1,29 @@
+{
+  "format": "sub15",
+  "name": "Laureta Grau DEV Editor IA Context",
+  "version": "1.1.28",
+  "server": {
+    "port": 4173,
+    "editor": "/editor.html",
+    "game": "/index.html",
+    "apiBase": "/api"
+  },
+  "collections": ["cities", "bikes", "police", "missions", "player", "buildings", "stores"],
+  "commands": {
+    "read": "GET /api/data/:name",
+    "write": "PUT /api/data/:name",
+    "exportMissions": "POST /api/export/missions",
+    "exportBundle": "POST /api/export/bundle",
+    "exportGameSub15": "POST /api/export/game-sub15"
+  },
+  "gameSub15": {
+    "file": "game.sub15",
+    "packageJsonKey": "gameData",
+    "compiler": "Compiller.bat/build:WEB inclui game.sub15; preview carrega ./game.sub15"
+  },
+  "mcp": {
+    "file": "IA-MCP.js",
+    "prompts": "prompts.js",
+    "context": "IAcontext.json"
+  }
+}

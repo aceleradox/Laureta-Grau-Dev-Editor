@@ -1,0 +1,63 @@
+{
+  "web": {
+    "name": "Laureta Grau Web",
+    "output": "game web",
+    "entry": "index.html",
+    "folders": ["assets", "objectives"],
+    "files": ["adscomplement.js", "IA-LagReductor.js", "icon.svg", "icon.png", "laureta.js", "laureta.sub15", "exc.js", "manifest.webmanifest", "sw.js"],
+    "copyDirs": ["src", "gamelogic", "addons"],
+    "three": "assets/three.module.js",
+    "threeFallback": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "ads": {
+      "enabled": true,
+      "slot": "laureta-grau-web-bottom",
+      "showPlaceholderOnLocalhost": false
+    }
+  },
+  "graphics": {
+    "pixelRatio": 0.45,
+    "shadows": false,
+    "shadowMapSize": 512,
+    "antialias": false,
+    "renderDistance": 85,
+    "fogNear": 20,
+    "fog": true,
+    "traffic": 1,
+    "pedestrianDetail": 0.3,
+    "police": 3,
+    "maxFps": 60,
+    "worldDetail": 0.18,
+    "vegetationDetail": 0.2,
+    "treeDensity": 0.5,
+    "bushDensity": 0.4,
+    "grassDensity": 0.3,
+    "windEvery": 4,
+    "poleLights": false,
+    "storeDetail": 0.25,
+    "establishments": 8,
+    "lensflare": false,
+    "dynamicResolution": false,
+    "minimap": true,
+    "minimapEvery": 3,
+    "hudEvery": 2,
+    "radio": false,
+    "autoQuality": false,
+    "preset": "low",
+    "overridesLocalSettings": true
+  },
+  "physics": {
+    "softCollision": true,
+    "collisionRagdoll": true,
+    "dismountRagdoll": true
+  },
+  "animation": {
+    "run": true,
+    "jump": true,
+    "ragdoll": true,
+    "grabClimb": true
+  },
+  "christmas": {
+    "available": false,
+    "default": "off"
+  }
+}

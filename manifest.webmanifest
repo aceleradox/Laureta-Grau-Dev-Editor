@@ -1,0 +1,19 @@
+{
+  "name": "Grau e Fuga",
+  "short_name": "Laureta Grau",
+  "description": "Jogo open world de moto e fuga da policia",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Laureta Grau DEV Editor IA Context",
+  "version": "1.1.28",
+  "purpose": "Contexto para IA/MCP editar o jogo Laureta Grau com comandos JS e API HTTP local.",
+  "howToRun": {
+    "editorServer": "node server.js (dentro de DEV-editor) ou start editor.bat",
+    "gamePreview": "http://localhost:4173/index.html",
+    "editorUI": "http://localhost:4173/editor.html"
+  },
+  "api": {
+    "health": "GET /api/health",
+    "listAll": "GET /api/data",
+    "getCollection": "GET /api/data/:name",
+    "saveCollection": "PUT /api/data/:name  body: { value: <json> }",
+    "exportMissions": "POST /api/export/missions  body: { value: <missions[]> }",
+    "exportBundle": "POST /api/export/bundle",
+    "exportGameSub15": "POST /api/export/game-sub15 (gera DEV-editor/game.sub15 e, se dentro do repo, também ./game.sub15 na raiz)"
+  },
+  "gameSub15": {
+    "file": "game.sub15",
+    "format": "laureta-game-sub15",
+    "knownInPackageJson": "package.json -> gameData: \"game.sub15\"",
+    "contains": ["cities","bikes","police","missions","player","buildings","stores"],
+    "compiler": "Compiller.bat / build:WEB lê e copia game.sub15 para a build (web-render.js). O jogo (DEV-editor/src/game/sub15.js) também carrega game.sub15 no preview."
+  },
+  "collections": {
+    "cities": "Mapas/cidades. Base: src/game/cities.js (CITIES).",
+    "bikes": "Motos. Base: src/game/constants.js (BIKE_DATA).",
+    "police": "Viaturas e motos policiais. Base: src/game/police.js (POLICE_TYPES).",
+    "missions": "Missões/carreira. Base: objectives/*.json e objectives/index.json.",
+    "player": "Aparência do personagem (cores/roupa). Base: src/game/player.js.",
+    "buildings": "Prédios/objetos colocáveis e wantedLevel associado.",
+    "stores": "Catálogo de lojas/estabelecimentos. Base: src/game/establishments.js."
+  },
+  "engineCommands": {
+    "note": "Comandos JS rápidos para rodar no console do preview (index.html) quando window.__GAME__ existir.",
+    "examples": [
+      "window.__GAME__.version",
+      "window.__GAME__.player.group.position.set(0,0,0)",
+      "window.__GAME__.player.yaw = 0",
+      "window.__GAME__.player.setBike(0)",
+      "window.__GAME__.player.bike.maxSpeed = 400",
+      "window.__GAME__.police.addWanted(2,'editor')",
+      "window.__GAME__.police.wantedLevel = 0",
+      "window.__GAME__.police.reset()",
+      "window.__GAME__.ui.showMessage('Editado pela IA', 2000)",
+      "window.__GAME__.missions.start('normal')"
+    ]
+  },
+  "safety": [
+    "Salvar JSON antes de exportar.",
+    "Exportar missions reescreve DEV-editor/objectives/*.json.",
+    "Para aplicar no jogo real, copie exports para src/game/ e objectives/ e rode npm run build:DISTS.",
+    "Use node ia-bughunt.js para checar dados/arquivos faltando ou inválidos."
+  ],
+  "bughunt": "node ia-bughunt.js"
+}
