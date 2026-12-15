@@ -1,0 +1,13 @@
+{
+  "id": 27,
+  "name": "Salto Longo",
+  "type": "Airtime",
+  "kind": "longAir",
+  "mode": "parkour-moto",
+  "desc": "Fique 2,5 segundos no ar em um único salto.",
+  "hint": "Enfrente a rampa em alta velocidade.",
+  "target": 2.5,
+  "timeLimit": 180,
+  "reward": 480,
+  "wanted": 2
+}

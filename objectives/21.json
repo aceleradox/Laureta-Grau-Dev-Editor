@@ -1,0 +1,13 @@
+{
+  "id": 21,
+  "name": "Escape em Alta Velocidade",
+  "type": "Escape Rápido",
+  "kind": "escape",
+  "mode": "normal",
+  "desc": "Largue 4 estrelas em menos de 3 minutos.",
+  "hint": "Distância é o melhor antídoto.",
+  "target": 4,
+  "timeLimit": 180,
+  "reward": 520,
+  "wanted": 4
+}

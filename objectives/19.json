@@ -1,0 +1,13 @@
+{
+  "id": 19,
+  "name": "Fuga com Checkpoints",
+  "type": "Fuga + Checkpoints",
+  "kind": "checkpoints",
+  "mode": "corrida",
+  "desc": "Passe 8 checkpoints com 2 estrelas de procurado.",
+  "hint": "Não pare para desviar; a polícia segue direto.",
+  "checkpoints": 8,
+  "timeLimit": 180,
+  "reward": 450,
+  "wanted": 2
+}

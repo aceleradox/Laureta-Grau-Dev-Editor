@@ -1,0 +1,13 @@
+{
+  "id": 23,
+  "name": "Chuva de Derrapagem",
+  "type": "Drift Extremo",
+  "kind": "drift",
+  "mode": "normal",
+  "desc": "Acumule 15 segundos de derrapagem.",
+  "hint": "Espaço + contraste na direção.",
+  "target": 15,
+  "timeLimit": 180,
+  "reward": 460,
+  "wanted": 2
+}

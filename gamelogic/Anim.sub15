@@ -1,0 +1,11 @@
+# Anim.sub15 - metadados de animação
+type: animation
+version: 1
+states:
+  - idle
+  - walk
+  - run
+  - ride
+  - skid
+  - wheelie
+owner: Anim.js

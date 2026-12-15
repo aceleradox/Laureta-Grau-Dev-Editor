@@ -1,0 +1,14 @@
+{
+  "id": 1,
+  "name": "Arrancada em Samambaia",
+  "type": "Velocidade Máxima",
+  "kind": "speed",
+  "mode": "normal",
+  "desc": "Alcance 140 km/h e mantenha por 3 segundos.",
+  "hint": "Use Shift para turbo e reta para ganhar velocidade.",
+  "target": 140,
+  "hold": 3,
+  "timeLimit": 90,
+  "reward": 200,
+  "wanted": 0
+}

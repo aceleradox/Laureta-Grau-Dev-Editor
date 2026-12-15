@@ -1,0 +1,13 @@
+{
+  "id": 29,
+  "name": "Fuga Total",
+  "type": "Fuga Total",
+  "kind": "escape",
+  "mode": "normal",
+  "desc": "Largue 5 estrelas de procurado.",
+  "hint": "Troque de rua, use rampas e não pare.",
+  "target": 5,
+  "timeLimit": 240,
+  "reward": 650,
+  "wanted": 5
+}

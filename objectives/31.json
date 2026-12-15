@@ -1,0 +1,13 @@
+{
+  "id": 31,
+  "name": "Stunt Duplo",
+  "type": "Stunt Duplo",
+  "kind": "combo",
+  "mode": "garupa",
+  "desc": "Some 220 pontos de manobras com garupa.",
+  "hint": "Empine e derrape em sequência.",
+  "target": 220,
+  "timeLimit": 210,
+  "reward": 600,
+  "wanted": 3
+}

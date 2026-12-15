@@ -1,0 +1,16 @@
+{
+  "id": 35,
+  "name": "Lenda do Grau",
+  "type": "Lenda",
+  "kind": "legend",
+  "mode": "corrida",
+  "desc": "Missão final: 12 checkpoints, escape de 6 estrelas, 8s de empinado e 8s de drift.",
+  "hint": "Tudo o que você aprendeu, em uma corrida só.",
+  "checkpoints": 12,
+  "target": 6,
+  "wheelieTarget": 8,
+  "driftTarget": 8,
+  "timeLimit": 420,
+  "reward": 1500,
+  "wanted": 6
+}

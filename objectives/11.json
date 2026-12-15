@@ -1,0 +1,13 @@
+{
+  "id": 11,
+  "name": "Turbo Constante",
+  "type": "Turbo",
+  "kind": "turbo",
+  "mode": "normal",
+  "desc": "Acumule 12 segundos com turbo ligado.",
+  "hint": "Segure Shift enquanto acelera.",
+  "target": 12,
+  "timeLimit": 120,
+  "reward": 300,
+  "wanted": 1
+}

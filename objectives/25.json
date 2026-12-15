@@ -1,0 +1,14 @@
+{
+  "id": 25,
+  "name": "Etapas a Pé",
+  "type": "Etapas",
+  "kind": "checkpoints",
+  "mode": "parkour-pe",
+  "desc": "Alcance 7 checkpoints a pé.",
+  "hint": "Shift para correr e Espaço para pular.",
+  "checkpoints": 7,
+  "timeLimit": 200,
+  "reward": 480,
+  "wanted": 2,
+  "foot": true
+}

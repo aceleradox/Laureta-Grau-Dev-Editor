@@ -1,0 +1,13 @@
+{
+  "id": 3,
+  "name": "Empinado Contínuo",
+  "type": "Empinado",
+  "kind": "wheelie",
+  "mode": "garupa",
+  "desc": "Fique empinado por 12 segundos.",
+  "hint": "Acelere e segure E quando estiver acima de 65 km/h.",
+  "target": 12,
+  "timeLimit": 120,
+  "reward": 260,
+  "wanted": 1
+}

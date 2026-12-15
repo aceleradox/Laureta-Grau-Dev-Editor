@@ -1,0 +1,13 @@
+{
+  "id": 33,
+  "name": "Corrida Final",
+  "type": "Corrida Final",
+  "kind": "checkpoints",
+  "mode": "corrida",
+  "desc": "Passe 10 checkpoints com 3 estrelas em 3 minutos.",
+  "hint": "É a prova final de conduction sob pressão.",
+  "checkpoints": 10,
+  "timeLimit": 180,
+  "reward": 750,
+  "wanted": 3
+}

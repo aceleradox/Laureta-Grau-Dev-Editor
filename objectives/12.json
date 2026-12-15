@@ -1,0 +1,13 @@
+{
+  "id": 12,
+  "name": "Corrida sem Batidas",
+  "type": "Clean Run",
+  "kind": "clean",
+  "mode": "normal",
+  "desc": "Percorra 1.800 metros sem bater.",
+  "hint": "Respeite curvas e prédios; uma batida reinicia a contagem.",
+  "target": 1800,
+  "timeLimit": 180,
+  "reward": 400,
+  "wanted": 0
+}

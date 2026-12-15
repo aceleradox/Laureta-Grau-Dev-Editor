@@ -1,0 +1,13 @@
+{
+  "id": 32,
+  "name": "Invisível no Radar",
+  "type": "Clean Run",
+  "kind": "clean",
+  "mode": "normal",
+  "desc": "Percorra 2.000 metros sem bater nem levar multa.",
+  "hint": "Respeite pardais e sinais vermelhos.",
+  "target": 2000,
+  "timeLimit": 210,
+  "reward": 580,
+  "wanted": 0
+}

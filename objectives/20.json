@@ -1,0 +1,13 @@
+{
+  "id": 20,
+  "name": "Entrega Relâmpago",
+  "type": "Entrega",
+  "kind": "checkpoints",
+  "mode": "corrida",
+  "desc": "Complete 6 checkpoints em 100 segundos.",
+  "hint": "Use atalhos e turbo.",
+  "checkpoints": 6,
+  "timeLimit": 100,
+  "reward": 480,
+  "wanted": 1
+}

@@ -1,0 +1,13 @@
+{
+  "id": 7,
+  "name": "Voo de Rampa",
+  "type": "Rampa / Airtime",
+  "kind": "air",
+  "mode": "parkour-moto",
+  "desc": "Acumule 8 segundos no ar.",
+  "hint": "Use as rampas amarelas espalhadas pela cidade.",
+  "target": 8,
+  "timeLimit": 150,
+  "reward": 300,
+  "wanted": 1
+}

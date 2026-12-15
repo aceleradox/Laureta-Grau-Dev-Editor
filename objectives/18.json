@@ -1,0 +1,13 @@
+{
+  "id": 18,
+  "name": "Combo de Manobras",
+  "type": "Combo",
+  "kind": "combo",
+  "mode": "normal",
+  "desc": "Some 150 pontos de manobras (empinado, drift e ar).",
+  "hint": "Combine E, Espaço e rampas.",
+  "target": 150,
+  "timeLimit": 180,
+  "reward": 420,
+  "wanted": 2
+}

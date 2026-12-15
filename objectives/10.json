@@ -1,0 +1,13 @@
+{
+  "id": 10,
+  "name": "Desvio por Pouco",
+  "type": "Near Miss",
+  "kind": "nearmiss",
+  "mode": "normal",
+  "desc": "Passe rente a 8 viaturas policiais.",
+  "hint": "Aproxime-se e desvie no último momento.",
+  "target": 8,
+  "timeLimit": 150,
+  "reward": 350,
+  "wanted": 3
+}

@@ -1,0 +1,13 @@
+{
+  "id": 34,
+  "name": "Maratona da Cidade",
+  "type": "Maratona",
+  "kind": "distance",
+  "mode": "normal",
+  "desc": "Dirija 5.000 metros pela cidade.",
+  "hint": "Use o mapa mental das avenidas.",
+  "target": 5000,
+  "timeLimit": 360,
+  "reward": 800,
+  "wanted": 1
+}

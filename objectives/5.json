@@ -1,0 +1,13 @@
+{
+  "id": 5,
+  "name": "Fuga de 2 Estrelas",
+  "type": "Fuga",
+  "kind": "escape",
+  "mode": "normal",
+  "desc": "Atinga 2 estrelas e desapareça da polícia.",
+  "hint": "Mude de direção, use becos e desligue o procurado.",
+  "target": 2,
+  "timeLimit": 150,
+  "reward": 300,
+  "wanted": 2
+}

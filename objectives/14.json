@@ -1,0 +1,14 @@
+{
+  "id": 14,
+  "name": "Parkour Urbano",
+  "type": "Parkour a Pé",
+  "kind": "checkpoints",
+  "mode": "parkour-pe",
+  "desc": "Alcance 5 checkpoints correndo e pulando.",
+  "hint": "Use Espaço para saltar obstáculos e subir rampas.",
+  "checkpoints": 5,
+  "timeLimit": 150,
+  "reward": 350,
+  "wanted": 1,
+  "foot": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": 9,
+  "name": "Sobrevivência Policial",
+  "type": "Sobrevivência",
+  "kind": "survive",
+  "mode": "normal",
+  "desc": "Sobreviva 60 segundos sendo perseguido por 3 estrelas.",
+  "hint": "Não pare. A polícia agora persegue a sua posição atual.",
+  "target": 60,
+  "timeLimit": 100,
+  "reward": 400,
+  "wanted": 3
+}

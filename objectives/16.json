@@ -1,0 +1,14 @@
+{
+  "id": 16,
+  "name": "Checkpoints em Alta Velocidade",
+  "type": "Checkpoints Rápidos",
+  "kind": "checkpoints",
+  "mode": "corrida",
+  "desc": "Passe 8 checkpoints mantendo pelo menos 100 km/h.",
+  "hint": "Aproxime-se em linha reta e não freie.",
+  "checkpoints": 8,
+  "minSpeed": 100,
+  "timeLimit": 150,
+  "reward": 420,
+  "wanted": 1
+}

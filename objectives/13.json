@@ -1,0 +1,14 @@
+{
+  "id": 13,
+  "name": "Fuga Desarmada",
+  "type": "Fuga a Pé",
+  "kind": "distance",
+  "mode": "parkour-pe",
+  "desc": "Corra 900 metros a pé sem ser capturado.",
+  "hint": "Shift faz correr; Espaço pula.",
+  "target": 900,
+  "timeLimit": 150,
+  "reward": 280,
+  "wanted": 1,
+  "foot": true
+}

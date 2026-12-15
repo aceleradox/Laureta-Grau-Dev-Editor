@@ -1,0 +1,14 @@
+{
+  "id": 24,
+  "name": "Fuga Sem Moto",
+  "type": "Fuga a Pé",
+  "kind": "escape",
+  "mode": "parkour-pe",
+  "desc": "Desapareça da polícia com 2 estrelas estando a pé.",
+  "hint": "Entre em estabelecimentos com F ou corra para longe.",
+  "target": 2,
+  "timeLimit": 180,
+  "reward": 450,
+  "wanted": 2,
+  "foot": true
+}

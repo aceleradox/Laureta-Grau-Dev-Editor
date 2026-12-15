@@ -1,0 +1,13 @@
+{
+  "id": 28,
+  "name": "Slalom da Cidade",
+  "type": "Slalom",
+  "kind": "checkpoints",
+  "mode": "corrida",
+  "desc": "Passe por 10 checkpoints em sequência.",
+  "hint": "Antecipe as curvas; os anéis mudam de cor.",
+  "checkpoints": 10,
+  "timeLimit": 210,
+  "reward": 520,
+  "wanted": 2
+}

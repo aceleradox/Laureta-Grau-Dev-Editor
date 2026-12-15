@@ -1,0 +1,13 @@
+{
+  "id": 15,
+  "name": "Rampa em Perseguição",
+  "type": "Rampa sob Pressão",
+  "kind": "air",
+  "mode": "parkour-moto",
+  "desc": "Acumule 6 segundos no ar com 1 estrela.",
+  "hint": "A polícia vai seguir direto; pule antes dela.",
+  "target": 6,
+  "timeLimit": 150,
+  "reward": 320,
+  "wanted": 1
+}

@@ -1,0 +1,5 @@
+# motocycle.sub15
+type: vehicle-config
+version: 1
+physics: MOTORCYCLE_PHYSICS
+owner: motocycle.js

@@ -1,0 +1,13 @@
+{
+  "id": 6,
+  "name": "Checkpoint Sprint",
+  "type": "Checkpoints",
+  "kind": "checkpoints",
+  "mode": "corrida",
+  "desc": "Passe por 6 checkpoints em menos de 2 minutos.",
+  "hint": "Os anéis amarelos mostram o próximo ponto.",
+  "checkpoints": 6,
+  "timeLimit": 120,
+  "reward": 350,
+  "wanted": 1
+}

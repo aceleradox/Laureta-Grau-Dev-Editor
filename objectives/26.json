@@ -1,0 +1,14 @@
+{
+  "id": 26,
+  "name": "Saltos do Parkour",
+  "type": "Saltos",
+  "kind": "jump",
+  "mode": "parkour-pe",
+  "desc": "Dê 12 saltos durante o parkour.",
+  "hint": "Espaço a cada aterrissagem.",
+  "target": 12,
+  "timeLimit": 180,
+  "reward": 420,
+  "wanted": 1,
+  "foot": true
+}

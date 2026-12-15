@@ -1,0 +1,13 @@
+{
+  "id": 4,
+  "name": "Derrapagem Controlada",
+  "type": "Derrapagem",
+  "kind": "drift",
+  "mode": "normal",
+  "desc": "Acumule 10 segundos de derrapagem.",
+  "hint": "Espaço + direção em alta velocidade fazem drift.",
+  "target": 10,
+  "timeLimit": 120,
+  "reward": 260,
+  "wanted": 1
+}

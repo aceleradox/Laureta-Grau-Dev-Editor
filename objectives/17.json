@@ -1,0 +1,13 @@
+{
+  "id": 17,
+  "name": "Empinar e Avançar",
+  "type": "Wheelie Distance",
+  "kind": "wheelieDistance",
+  "mode": "garupa",
+  "desc": "Avance 600 metros com a moto empinada.",
+  "hint": "E + aceleração; mantenha o equilíbrio.",
+  "target": 600,
+  "timeLimit": 150,
+  "reward": 360,
+  "wanted": 1
+}

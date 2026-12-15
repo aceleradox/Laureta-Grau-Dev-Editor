@@ -1,0 +1,13 @@
+{
+  "id": 2,
+  "name": "Primeiro Rolê Longo",
+  "type": "Percurso Longo",
+  "kind": "distance",
+  "mode": "normal",
+  "desc": "Percorra 1.500 metros sem ser capturado.",
+  "hint": "Siga pelas avenidas e evite os pardais.",
+  "target": 1500,
+  "timeLimit": 150,
+  "reward": 220,
+  "wanted": 0
+}

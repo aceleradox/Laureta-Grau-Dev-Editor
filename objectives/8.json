@@ -1,0 +1,13 @@
+{
+  "id": 8,
+  "name": "Procurado Ativo",
+  "type": "Procurado",
+  "kind": "wanted",
+  "mode": "normal",
+  "desc": "Chegue a 3 estrelas de procurado.",
+  "hint": "Passe acima de 90 km/h nos pardais ou fure o sinal vermelho.",
+  "target": 3,
+  "timeLimit": 120,
+  "reward": 250,
+  "wanted": 1
+}

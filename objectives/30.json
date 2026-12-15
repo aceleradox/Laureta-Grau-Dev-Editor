@@ -1,0 +1,14 @@
+{
+  "id": 30,
+  "name": "Checkpoints Turbo",
+  "type": "Checkpoints + Turbo",
+  "kind": "checkpoints",
+  "mode": "corrida",
+  "desc": "Passe 6 checkpoints e use 8 segundos de turbo.",
+  "hint": "Segure Shift entre os anéis.",
+  "checkpoints": 6,
+  "turboTarget": 8,
+  "timeLimit": 160,
+  "reward": 550,
+  "wanted": 2
+}
